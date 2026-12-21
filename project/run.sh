@@ -18,7 +18,8 @@ if [[ ! -d "$MODULE_PATH" ]]; then
 fi
 
 mkdir -p bin/application
-cp src/application/*.fxml src/application/*.png bin/application/
+cp src/application/*.fxml bin/application/
+cp src/application/*.png bin/application/ 2>/dev/null || true
 
 javac -d bin \
   --module-path "$MODULE_PATH" \
