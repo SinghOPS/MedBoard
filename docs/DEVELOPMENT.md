@@ -51,7 +51,7 @@ javac -d bin \
   src/module-info.java src/application/*.java
 java --module-path "$MODULE_PATH:bin" \
   --add-modules javafx.controls,javafx.fxml \
-  -m project/application.Main
+  -m application/application.Main
 ```
 
 If JavaFX is available in `/usr/share/openjfx/lib`, set `JAVAFX_SDK=/usr/share/openjfx` only if the SDK directory has a `lib` child with the JavaFX jars. The repository does not download or vendor JavaFX.
