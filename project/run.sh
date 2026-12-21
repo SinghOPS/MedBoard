@@ -27,4 +27,4 @@ javac -d bin \
 
 java --module-path "$MODULE_PATH:bin" \
   --add-modules javafx.controls,javafx.fxml \
-  -m project/application.Main
+  -m application/application.Main
